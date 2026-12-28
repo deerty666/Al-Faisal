@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "deerty-drivers-v11";
+const CACHE_NAME = "deerty-drivers-v12";
 
 /* ملفات أساسية: غياب أيٍّ منها لا يمنع تثبيت الباقي */
 const APP_FILES = [
